@@ -429,6 +429,56 @@ Searches for stocks based on a partial or full ticker symbol or company name.
       ]
     }
     ```
+# User Details API Endpoints
+
+## Get Current User's Details
+
+### Request
+- **Method**: `GET`
+- **URL**: `/api/users/current`
+
+### Response
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+  ```json
+  {
+     "id": 1,
+     "username": "QuentinP",
+     "email": "quentinepace@gmail.com",
+     "cash_balance": 34562.86,
+     "createdAt": "2021-11-19 20:39:36"
+  }
+  ```
+
+## Update Current User's Cash Balance
+
+### Request
+- **Method**: `PATCH`
+- **URL**: `/api/users/current`
+- **Headers**: `Content-Type: application/json`
+- **Body**:
+  ```json
+  {
+     "New_balance": 2109.43
+  }
+  ```
+
+### Response
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+  ```json
+  {
+     "id": 1,
+     "username": "QuentinP",
+     "email": "quentinepace@gmail.com",
+     "cash_balance": 2109.43,
+     "createdAt": "2021-11-19 20:39:36"
+  }
+  
 
 ---
 
