@@ -200,6 +200,27 @@ Removes a specified stock from the current user's portfolio.
       "message": "Stock couldn't be found"
     }
     ```
+---
+
+## Delete all stocks from Current User's Portfolio
+
+Removes a specified stock from the current user's portfolio.
+
+- **Require Authentication**: true
+- **Request**:
+  - **Method**: `DELETE`
+  - **Route**: `/api/portfolio/current`
+
+- **Successful Response**:
+  - **Status Code**: `200`
+  - **Headers**:
+    - `Content-Type: application/json`
+  - **Body**:
+    ```json
+    {
+      "message": "successfully deleted"
+    }
+    ```
 
 ---
 
